@@ -19,7 +19,7 @@ services:
   # Catches every email sent in development (SMTP :1025, web UI :8025).
   # Nothing leaves the machine.
   mailpit:
-    image: axllent/mailpit:v1.31.3@sha256:ed9b00c609e77e99c79b93f1178255ebc271868920f2c69a8d166bd5634ed10d
+    image: axllent/mailpit:v1.35.0@sha256:e8e223dffcee725fc0e54371980e4c640a8994bcc38426a381f71988ef0749ec
     ports:
       - "127.0.0.1:1025:1025"
       - "127.0.0.1:8025:8025"
